@@ -1,61 +1,25 @@
-# Christian Hernandez
+# Christian Hernández Escamilla
 
-**AI Systems Engineer** — Multi-agent orchestration, LLM pipelines, and AI-powered products.
+I build systems that move money and don't lose any of it when something breaks. Solutions architect and backend engineer,
+working remotely from Mexico City (UTC−6).
 
-Building production AI systems with architecture clarity, persistent observability, and measurable execution.
+**[My portfolio](https://christianhernandez.vercel.app/en) is six claims about my work, and you can try to break each one in
+your browser.** The first takes ten seconds: cut the power to a cash machine halfway through a withdrawal.
 
----
+From July 2024 to October 2026 I was a consultant at a leading Latin American airline. I designed the AWS architecture of
+its seven financial systems, took them to production and, from April 2026, led four developers. That code is private.
+Everything here is my own and runs on made-up data.
 
-## Flagship System
+| | What it shows | Built with |
+|---|---|---|
+| **[Courier](https://github.com/christianescamilla15-cell/acuse/blob/main/README.en.md)** | A bank saying yes doesn't mean it has the payment. A lab breaks the service eight ways while payments come in, and every ledger still agrees to the cent | Kubernetes, Terraform, Helm, PostgreSQL, Prometheus, Python |
+| **[Till](https://github.com/christianescamilla15-cell/till/blob/main/README.en.md)** | A cash machine that never charges without paying out, whenever the power fails | Python, FastAPI, ISO 8583 |
+| **[Decant](https://github.com/christianescamilla15-cell/decant/blob/main/README.en.md)** | How to retire an old system: the new one has to give the same numbers first. 13.7 million cells compared, none different. Stage 2 of 4 | .NET, SQL Server, PostgreSQL |
+| **[Tollgate](https://github.com/christianescamilla15-cell/agentguard)** | An AI agent can be wrong without emptying the till: eight rules, and nothing it writes changes them | Python, no dependencies |
+| **[Switchboard](https://github.com/christianescamilla15-cell/callforge)** | Measure the search before you trust the answer: a support assistant whose RAG evaluation can block a change | Python, Whisper, LangGraph |
+| **[Perito](https://github.com/christianescamilla15-cell/perito/blob/main/README.en.md)** | An insurance claims assistant that proposes while the rules decide | .NET, Semantic Kernel |
 
-### NexusForge AI — [Live Demo](https://07-nexusforge-ai.vercel.app)
+Each of them runs its tests, CodeQL, Semgrep, Trivy and Gitleaks on every change. Most of the documentation is in Spanish.
 
-Enterprise multi-agent orchestration platform with 3 real business use cases:
-
-| Use Case | Agents | Description |
-|----------|--------|-------------|
-| Enterprise Operations | 8 | Customer request processing: scheduling, contracts, CRM, notifications |
-| Document Intelligence | 7 | Document classification, extraction, validation, summarization |
-| Portfolio Copilot | 6 | Portfolio Q&A with project comparison and skill mapping |
-
-**Infrastructure:** DAG execution · 6 swarm topologies · 3-tier memory · self-healing (5 strategies) · LLM router with circuit breaker · persistent observability · evaluation harness (16 scenarios) · interactive playground · cost tracking
-
-`Python` `FastAPI` `PostgreSQL` `pgvector` `Redis` `Docker` `React` `Groq` `Claude`
-
-## Featured Systems
-
-| Project | Description | Links |
-|---------|-------------|-------|
-| [MindScrolling](https://github.com/christianescamilla15-cell/MindScrolling) | AI mobile product — adaptive recommendation, 13K+ quotes, Play Store | [Releases](https://github.com/christianescamilla15-cell/MindScrolling/releases) |
-| [FinanceAI Dashboard](https://github.com/christianescamilla15-cell/finance-ai-dashboard) | Financial analytics — anomaly detection, ML forecasting, 104 tests | [Demo](https://finance-ai-dashboard-omega.vercel.app) |
-| [Ad Analytics Pipeline](https://github.com/christianescamilla15-cell/ad-analytics-pipeline) | Marketing ETL — Meta + Google + GA4, 124 tests | [Demo](https://ad-analytics-pipeline.vercel.app) |
-
-## Supporting Systems
-
-| Project | Description | Links |
-|---------|-------------|-------|
-| [HRScout LLM](https://github.com/christianescamilla15-cell/hr-scout-llm) | AI candidate screening — 4-agent pipeline, 0-100 scoring | [Demo](https://hr-scout-llm.vercel.app) |
-| [AI Document Pipeline](https://github.com/christianescamilla15-cell/ai-document-pipeline) | Document intelligence — 4 CrewAI agents, 2 MCP servers | [Demo](https://ai-document-pipeline.vercel.app) |
-| [Playwright Automation](https://github.com/christianescamilla15-cell/playwright-automation) | Browser automation — 3 real scrapers, zero mocks | [GitHub](https://github.com/christianescamilla15-cell/playwright-automation) |
-
-## Key Metrics
-
-| Metric | Value |
-|--------|-------|
-| AI Systems | 18 deployed |
-| Platform Agents | 22 + 21 use-case agents |
-| Tests | 1,346+ automated |
-| Real Use Cases | 3 on NexusForge |
-| Evaluation Scenarios | 16 |
-| Experience | 3+ years with LLMs |
-| RLHF | Scale AI (Claude & GPT-4o) |
-
-## Tech Stack
-
-`Python` `FastAPI` `React` `Flutter` `PostgreSQL` `pgvector` `Redis` `Docker` `Claude API` `Groq` `LangChain` `CrewAI`
-
----
-
-**Portfolio:** [ch65-portfolio.vercel.app](https://ch65-portfolio.vercel.app)
-**LinkedIn:** [christianescamilla15-cell](https://linkedin.com/in/christianescamilla15-cell)
-**Email:** christianescamilla15@gmail.com
+[Portfolio](https://christianhernandez.vercel.app/en) · [Portafolio en español](https://christianhernandez.vercel.app) ·
+[LinkedIn](https://www.linkedin.com/in/christian-hernandez-830952273) · christianescamilla15@gmail.com
